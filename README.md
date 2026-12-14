@@ -5,7 +5,7 @@
   💡 &nbsp;I try to build software that helps me learn new things and, hopefully, makes other people's lives a little easier.<br>
   🎓 &nbsp;I'm a self-taught developer who enjoys coding and discovering how things work under the hood.<br>
   🌱 &nbsp;I'm primarily a web developer, but I also enjoy building developer tools, exploring systems programming, and working on embedded and Linux-related projects.<br>
-  🤖 &nbsp;To learn how I use AI to assist with coding, you can check my agentic development environment <a href="https://github.com/TatuMon/agentic-nix">here</a>. There you can see what I use and how<br>
+  🤖 &nbsp;To learn how I use AI to assist with coding, you can check my agentic development environment <a href="https://github.com/TatuMon/agentic-nix">here</a>. There you can see what I use and how.<br>
   🕵🏼‍♂️ &nbsp;Feel free to check out my <a href="https://portfolio-two-sigma-91.vercel.app/">portfolio</a> to learn a bit more about me. I'm always happy to hear your feedback and suggestions!
 </p>
 <h3 id="-tech-stack">🛠 &nbsp;Technologies & Tools</h3>
