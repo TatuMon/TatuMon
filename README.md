@@ -2,10 +2,11 @@
 
 <h3 id="-about-me">👨🏻‍💻 &nbsp;About Me</h3>
 <p>
-  💡 &nbsp;I love to write software that helps me learn and also helps others.<br>
-  🎓 &nbsp;I'm a self taught developer. I enjoy coding and that makes learning a fun process.<br>
-  🌱 &nbsp;I'm primarily a web developer, but I also like to build some tools.<br>
-  🕵🏼‍♂️ &nbsp;Check out my <a href="https://portfolio-two-sigma-91.vercel.app/">portfolio</a> for more details about me. I’m open to feedback and suggestions!
+  💡 &nbsp;I love building software that helps me learn new things and, hopefully, makes other people's lives a little easier..<br>
+  🎓 &nbsp;I'm a self-taught developer who genuinely enjoys coding and discovering how things work under the hood.<br>
+  🌱 &nbsp;I'm primarily a web developer, but I also enjoy exploring systems programming, embedded development, and Linux-related projects.<br>
+  🤖 &nbsp;I do use agents and LLMs to help me code, but I still enjoy hand-writing most of my projects. If you're curious, you can find my agentic development environment, built with Nix, <a href="https://github.com/TatuMon/agentic-nix"> </a>.<br>
+  🕵🏼‍♂️ &nbsp;Feel free to check out my <a href="https://portfolio-two-sigma-91.vercel.app/">portfolio</a> to learn a bit more about me. I'm always happy to hear your feedback and suggestions!
 </p>
 <h3 id="-tech-stack">🛠 &nbsp;Tech I Work With</h3>
 <p>
